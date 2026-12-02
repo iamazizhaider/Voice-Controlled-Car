@@ -1,7 +1,0 @@
-Dependencies for Project 'Main', Target 'Target 1': (DO NOT MODIFY !)
-F (.\startup_TM4C123.s)(0x63BE753F)(--cpu Cortex-M4.fp --pd "__EVAL SETA 1" -g --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\TI\TM4C123--list .\startup_tm4c123.lst --xref -o .\startup_tm4c123.o --depend .\startup_tm4c123.d)
-F (.\VoiceControlledCar.c)(0x63C1A988)(-c --cpu Cortex-M4.fp -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\TI\TM4C123-DTM4C123GH6PM-o .\voicecontrolledcar.o --omf_browse .\voicecontrolledcar.crf --depend .\voicecontrolledcar.d)
-I (C:\Keil\ARM\ARMCC\include\stdio.h)(0x51C7E174)
-I (C:\Keil\ARM\ARMCC\include\stdlib.h)(0x51C7E174)
-I (C:\Keil\ARM\ARMCC\include\stdint.h)(0x51C7E174)
-I (C:\Keil\ARM\ARMCC\include\string.h)(0x51C7E174)
